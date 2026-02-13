@@ -1,0 +1,99 @@
+🥇 FIRST – Basic Scraper + FastAPI
+🎯 Goal:
+
+Simple scraping + API working ho.
+
+Tum kya karoge:
+
+1️⃣ Ek simple website choose karo (demo ke liye)
+2️⃣ Python se scrape karo:
+
+Business Name
+
+Phone
+
+Email
+
+Address
+
+3️⃣ FastAPI mein endpoint banao:
+
+POST /scrape
+GET /leads
+
+4️⃣ MongoDB connect karo
+5️⃣ Data store karo
+
+👉 Is stage par:
+System manually trigger hoga.
+
+🥈 SECOND – Background Tasks with Celery
+
+Ab system professional banega.
+
+🎯 Goal:
+
+Scraping background mein ho.
+
+Tum kya karoge:
+
+1️⃣ Redis setup
+2️⃣ Celery configure
+3️⃣ Scraping function ko task banao
+4️⃣ FastAPI se Celery task trigger karo
+
+Ab jab:
+
+POST /scrape
+
+call hoga → scraping background mein chalegi.
+
+User ko immediately response milega:
+"Task Started"
+
+🥉 THIRD – Smart Filtering & Deduplication
+
+Ab system real client ready hoga.
+
+Add these:
+
+✔ Duplicate email remove
+✔ Invalid email filter
+✔ Country/City filter
+✔ Industry keyword filter
+✔ Pagination support
+
+MongoDB mein indexes lagao:
+
+email unique
+
+company name index
+
+🏆 FOURTH – Export & Client Friendly Features
+
+Ab Upwork level feature add karo.
+
+Add:
+
+✔ Export CSV endpoint
+GET /export
+
+✔ Status endpoint
+GET /task-status/{id}
+
+✔ Simple dashboard (optional)
+
+📂 Final Project Structure
+app/
+ ├── main.py
+ ├── database.py
+ ├── models.py
+ ├── schemas.py
+ ├── routes/
+ ├── tasks/
+ ├── scraper/
+ ├── utils/
+ └── worker.py
+💼 Upwork Portfolio Description (Use This)
+
+Built a scalable B2B lead generation scraping system using FastAPI, Celery, and MongoDB. The system extracts business contact information, removes duplicates, stores structured data, and allows API-based CSV export. Designed for high-performance background scraping and automation.
